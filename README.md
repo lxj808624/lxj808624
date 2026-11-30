@@ -8,7 +8,17 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 
 - 🤖 Creator of [**dsh-tool-git**](https://github.com/lxj808624/dsh-tool-git) — structured safe Git tools for DeepSeek Harness, published on [npm](https://www.npmjs.com/package/dsh-tool-git) and listed in the official [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness)
 - 📊 Contributor at **QuantSkills** ([quantskills](https://github.com/quantskills)) — 46 commits across 4 agent-skill repos (ETF flow radar · Black-Litterman portfolio · A2 first-limit-up alpha · autoencoder anomaly detection)
+- 🧭 [**PDCA Core**](https://github.com/lxj808624/pdca-core) — self-hosted goal and task planning template with a six-level goal chain and agent onboarding guide
+- 🔬 **Quant research skills**: [strategy diversity](https://github.com/lxj808624/skill-strategy-diversity) · [weather and agricultural chain](https://github.com/lxj808624/skill-weather-agri-chain) · [futures session returns](https://github.com/lxj808624/skill-futures-session-split)
 - ✍️ Writing at [blog](https://lxj808624.github.io/blog/) · TypeScript / Node.js / Python / Quant research
+
+### Selected upstream contributions
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| QuantStudio | [#25 — fix misleading service-connection error in the skills listing](https://github.com/quantskills/QuantStudio/pull/25) | Merged |
+| DeepSeek Harness ecosystem | [#14 — add dsh-tool-git to the curated tool list](https://github.com/0xsline/awesome-deepseek-harness/pull/14) | Merged |
+| Letta Agent Skills | [#115 — fix Jupyter notebook scaffold output location](https://github.com/letta-ai/skills/pull/115) | Submitted · AI-authored, tested; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
