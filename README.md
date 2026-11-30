@@ -19,6 +19,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | QuantStudio | [#25 — fix misleading service-connection error in the skills listing](https://github.com/quantskills/QuantStudio/pull/25) | Merged |
 | DeepSeek Harness ecosystem | [#14 — add dsh-tool-git to the curated tool list](https://github.com/0xsline/awesome-deepseek-harness/pull/14) | Merged |
 | Letta Agent Skills | [#115 — fix Jupyter notebook scaffold output location](https://github.com/letta-ai/skills/pull/115) | Submitted · AI-authored, tested; awaiting review |
+| Rollup | [#6711 — document multiple JavaScript API outputs](https://github.com/rollup/rollup/pull/6711) | Submitted · AI-authored, docs validated; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
