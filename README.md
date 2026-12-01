@@ -23,7 +23,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Merged · AI-authored, source checked |
 | Instructor | [#3156 — clarify validation retry and timeout semantics](https://github.com/567-labs/instructor/pull/3156) | Submitted · AI-authored, source checked; awaiting review |
 | Ragas | [#3190 — update quickstart template discovery](https://github.com/vibrantlabsai/ragas/pull/3190) | Submitted · AI-authored, source checked; awaiting review |
-| Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Submitted · AI-authored, source checked; awaiting review |
+| Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Merged · AI-authored, source checked |
 | rsyslog | [#8134 — correct imrelp parameter and statistics references](https://github.com/rsyslog/rsyslog/pull/8134) | WiP draft · AI-authored, source checked; awaiting docs CI |
 | lmms-eval | [#1726 — align uv quickstart and environment setup](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1726) | Merged · AI-authored, uv command smoke tested |
 | Etherpad | [#8596 — correct source installation steps and pnpm requirement](https://github.com/ether/etherpad/pull/8596) | Submitted · AI-authored, clone command smoke tested; awaiting review |
