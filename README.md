@@ -24,6 +24,8 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Instructor | [#3156 — clarify validation retry and timeout semantics](https://github.com/567-labs/instructor/pull/3156) | Submitted · AI-authored, source checked; awaiting review |
 | Ragas | [#3190 — update quickstart template discovery](https://github.com/vibrantlabsai/ragas/pull/3190) | Submitted · AI-authored, source checked; awaiting review |
 | Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Submitted · AI-authored, source checked; awaiting review |
+| rsyslog | [#8134 — correct imrelp parameter and statistics references](https://github.com/rsyslog/rsyslog/pull/8134) | WiP draft · AI-authored, source checked; awaiting docs CI |
+| lmms-eval | [#1726 — align uv quickstart and environment setup](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1726) | Submitted · AI-authored, uv command smoke tested; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
