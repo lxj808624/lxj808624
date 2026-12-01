@@ -28,6 +28,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | lmms-eval | [#1726 — align uv quickstart and environment setup](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1726) | Submitted · AI-authored, uv command smoke tested; awaiting review |
 | Etherpad | [#8596 — correct source installation steps and pnpm requirement](https://github.com/ether/etherpad/pull/8596) | Submitted · AI-authored, clone command smoke tested; awaiting review |
 | Kornia | [#6982 — align ONNXSequential examples with selected model shape](https://github.com/kornia/kornia/pull/6982) | Draft submitted · AI-authored, source checked; inference not run |
+| Open-source AI contribution policies | [#96 — add five policies and refresh Kornia](https://github.com/melissawm/open-source-ai-contribution-policies/pull/96) | Submitted · AI-authored, sources verified; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
