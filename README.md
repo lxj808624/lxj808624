@@ -37,6 +37,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
 | GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Draft submitted · AI-authored, source checked; no runtime tests |
 | Hookable | [#181 — correct hook invocation method signatures](https://github.com/unjs/hookable/pull/181) | Submitted · AI-authored, published API examples tested |
+| Scule | [#151 — document pre-split words and custom case joiners](https://github.com/unjs/scule/pull/151) | Submitted · AI-authored, published API examples tested |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
