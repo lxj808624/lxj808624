@@ -33,6 +33,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
 | GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Draft submitted · AI-authored, source checked; awaiting review |
 | GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Draft submitted · AI-authored, manifest checked; no runtime tests |
+| Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI example tested |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
