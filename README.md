@@ -26,6 +26,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Submitted · AI-authored, source checked; awaiting review |
 | rsyslog | [#8134 — correct imrelp parameter and statistics references](https://github.com/rsyslog/rsyslog/pull/8134) | WiP draft · AI-authored, source checked; awaiting docs CI |
 | lmms-eval | [#1726 — align uv quickstart and environment setup](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1726) | Submitted · AI-authored, uv command smoke tested; awaiting review |
+| Etherpad | [#8596 — correct source installation steps and pnpm requirement](https://github.com/ether/etherpad/pull/8596) | Submitted · AI-authored, clone command smoke tested; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
