@@ -35,6 +35,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Approved by project member’s AI reviewer · draft, no runtime tests |
 | Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI examples tested; review feedback addressed |
 | Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
+| GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Draft submitted · AI-authored, source checked; no runtime tests |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
