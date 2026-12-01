@@ -19,8 +19,8 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | QuantStudio | [#25 — fix misleading service-connection error in the skills listing](https://github.com/quantskills/QuantStudio/pull/25) | Merged |
 | DeepSeek Harness ecosystem | [#14 — add dsh-tool-git to the curated tool list](https://github.com/0xsline/awesome-deepseek-harness/pull/14) | Merged |
 | Letta Agent Skills | [#115 — fix Jupyter notebook scaffold output location](https://github.com/letta-ai/skills/pull/115) | Submitted · AI-authored, tested; awaiting review |
-| Rollup | [#6711 — document multiple JavaScript API outputs](https://github.com/rollup/rollup/pull/6711) | Merged · AI-authored, docs validated |
-| Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Draft submitted · AI-authored, source checked; awaiting maintainer review |
+| Rollup | [#6711 — document multiple JavaScript API outputs](https://github.com/rollup/rollup/pull/6711) | Merged and released in v4.69.2 · AI-authored, docs validated |
+| Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Submitted · AI-authored, source checked; awaiting maintainer review |
 | Instructor | [#3156 — clarify validation retry and timeout semantics](https://github.com/567-labs/instructor/pull/3156) | Submitted · AI-authored, source checked; awaiting review |
 | Ragas | [#3190 — update quickstart template discovery](https://github.com/vibrantlabsai/ragas/pull/3190) | Submitted · AI-authored, source checked; awaiting review |
 | Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Submitted · AI-authored, source checked; awaiting review |
@@ -32,8 +32,8 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | OpenHands docs | [#1211 — align contributor Node requirement with Agent Canvas](https://github.com/OpenHands/docs/pull/1211) | Submitted · AI-authored, source checked; awaiting review |
 | Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
 | GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Draft submitted · AI-authored, source checked; awaiting review |
-| GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Draft submitted · AI-authored, manifest checked; no runtime tests |
-| Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI example tested |
+| GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Approved by project member’s AI reviewer · draft, no runtime tests |
+| Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI examples tested; review feedback addressed |
 | Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
