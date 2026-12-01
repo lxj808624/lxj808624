@@ -31,6 +31,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Open-source AI contribution policies | [#96 — add five policies and refresh Kornia](https://github.com/melissawm/open-source-ai-contribution-policies/pull/96) | Submitted · AI-authored, sources verified; awaiting review |
 | OpenHands docs | [#1211 — align contributor Node requirement with Agent Canvas](https://github.com/OpenHands/docs/pull/1211) | Submitted · AI-authored, source checked; awaiting review |
 | Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
+| GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Draft submitted · AI-authored, source checked; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
