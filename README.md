@@ -20,7 +20,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | DeepSeek Harness ecosystem | [#14 — add dsh-tool-git to the curated tool list](https://github.com/0xsline/awesome-deepseek-harness/pull/14) | Merged |
 | Letta Agent Skills | [#115 — fix Jupyter notebook scaffold output location](https://github.com/letta-ai/skills/pull/115) | Submitted · AI-authored, tested; awaiting review |
 | Rollup | [#6711 — document multiple JavaScript API outputs](https://github.com/rollup/rollup/pull/6711) | Merged and released in v4.69.2 · AI-authored, docs validated |
-| Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Submitted · AI-authored, source checked; awaiting maintainer review |
+| Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Merged · AI-authored, source checked |
 | Instructor | [#3156 — clarify validation retry and timeout semantics](https://github.com/567-labs/instructor/pull/3156) | Submitted · AI-authored, source checked; awaiting review |
 | Ragas | [#3190 — update quickstart template discovery](https://github.com/vibrantlabsai/ragas/pull/3190) | Submitted · AI-authored, source checked; awaiting review |
 | Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Submitted · AI-authored, source checked; awaiting review |
