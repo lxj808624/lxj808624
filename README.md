@@ -21,6 +21,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Letta Agent Skills | [#115 — fix Jupyter notebook scaffold output location](https://github.com/letta-ai/skills/pull/115) | Submitted · AI-authored, tested; awaiting review |
 | Rollup | [#6711 — document multiple JavaScript API outputs](https://github.com/rollup/rollup/pull/6711) | Submitted · AI-authored, docs validated; awaiting review |
 | Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Draft submitted · AI-authored, source checked; awaiting maintainer review |
+| Instructor | [#3156 — clarify validation retry and timeout semantics](https://github.com/567-labs/instructor/pull/3156) | Submitted · AI-authored, source checked; awaiting review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
