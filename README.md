@@ -20,6 +20,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | DeepSeek Harness ecosystem | [#14 — add dsh-tool-git to the curated tool list](https://github.com/0xsline/awesome-deepseek-harness/pull/14) | Merged |
 | Letta Agent Skills | [#115 — fix Jupyter notebook scaffold output location](https://github.com/letta-ai/skills/pull/115) | Submitted · AI-authored, tested; awaiting review |
 | Rollup | [#6711 — document multiple JavaScript API outputs](https://github.com/rollup/rollup/pull/6711) | Submitted · AI-authored, docs validated; awaiting review |
+| Octane | [#3216 — align contributor guide with current toolchain](https://github.com/octanejs/octane/pull/3216) | Draft submitted · AI-authored, source checked; awaiting maintainer review |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
 <tr>
