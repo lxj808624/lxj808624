@@ -27,7 +27,7 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | rsyslog | [#8134 — correct imrelp parameter and statistics references](https://github.com/rsyslog/rsyslog/pull/8134) | WiP draft · AI-authored, source checked; awaiting docs CI |
 | lmms-eval | [#1726 — align uv quickstart and environment setup](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1726) | Submitted · AI-authored, uv command smoke tested; awaiting review |
 | Etherpad | [#8596 — correct source installation steps and pnpm requirement](https://github.com/ether/etherpad/pull/8596) | Submitted · AI-authored, clone command smoke tested; awaiting review |
-| Kornia | [#6982 — align ONNXSequential examples with selected model shape](https://github.com/kornia/kornia/pull/6982) | Draft submitted · AI-authored, source checked; inference not run |
+| Kornia | [#6982 — clarify ONNXSequential setup and chained models](https://github.com/kornia/kornia/pull/6982) | Submitted · AI-authored, member review feedback addressed; awaiting re-review |
 | Open-source AI contribution policies | [#96 — add five policies and refresh Kornia](https://github.com/melissawm/open-source-ai-contribution-policies/pull/96) | Submitted · AI-authored, sources verified; awaiting review |
 | OpenHands docs | [#1211 — align contributor Node requirement with Agent Canvas](https://github.com/OpenHands/docs/pull/1211) | Submitted · AI-authored, source checked; awaiting review |
 | Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
@@ -35,8 +35,8 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Approved by project member’s AI reviewer · draft, no runtime tests |
 | Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI examples tested; review feedback addressed |
 | Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
-| GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Draft submitted · AI-authored, source checked; no runtime tests |
-| Hookable | [#181 — correct hook invocation method signatures](https://github.com/unjs/hookable/pull/181) | Submitted · AI-authored, published API examples tested |
+| GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Approved by project member’s AI reviewer · draft, no runtime tests |
+| Hookable | [#181 — correct hook invocation method signatures](https://github.com/unjs/hookable/pull/181) | Submitted · AI-authored, published API examples tested; review feedback addressed |
 | Scule | [#151 — document pre-split words and custom case joiners](https://github.com/unjs/scule/pull/151) | Submitted · AI-authored, published API examples tested |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
