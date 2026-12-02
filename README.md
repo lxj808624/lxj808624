@@ -32,10 +32,10 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | OpenHands docs | [#1211 — align contributor Node requirement with Agent Canvas](https://github.com/OpenHands/docs/pull/1211) | Submitted · AI-authored, source checked; awaiting review |
 | Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
 | GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Draft submitted · AI-authored, source checked; awaiting review |
-| GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Approved by project member’s AI reviewer · draft, no runtime tests |
+| GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Merged · AI-authored, source checked; no runtime tests |
 | Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI examples tested; review feedback addressed |
 | Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
-| GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Approved by project member’s AI reviewer · draft, no runtime tests |
+| GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Merged · AI-authored, source checked; no runtime tests |
 | Hookable | [#181 — correct hook invocation method signatures](https://github.com/unjs/hookable/pull/181) | Submitted · AI-authored, published API examples tested; review feedback addressed |
 | Scule | [#151 — document pre-split words and custom case joiners](https://github.com/unjs/scule/pull/151) | Submitted · AI-authored, published API examples tested |
 | OpenBB | [#7882 — normalize SEC sequential statement growth rates](https://github.com/openbq-org/OpenBB/pull/7882) | Draft submitted · AI-authored, 581 regression tests and live-data API checks passed |
