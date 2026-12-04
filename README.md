@@ -26,12 +26,12 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Cloudflare vinext | [#5014 — align local setup and testing guidance](https://github.com/cloudflare/vinext/pull/5014) | Merged · AI-authored, source checked |
 | rsyslog | [#8134 — correct imrelp parameter and statistics references](https://github.com/rsyslog/rsyslog/pull/8134) | WiP draft · AI-authored, source checked; awaiting docs CI |
 | lmms-eval | [#1726 — align uv quickstart and environment setup](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1726) | Merged · AI-authored, uv command smoke tested |
-| Etherpad | [#8596 — correct source installation steps and pnpm requirement](https://github.com/ether/etherpad/pull/8596) | Submitted · AI-authored, clone command smoke tested; awaiting review |
-| Kornia | [#6982 — clarify ONNXSequential setup and chained models](https://github.com/kornia/kornia/pull/6982) | Submitted · AI-authored, member review feedback addressed; awaiting re-review |
+| Etherpad | [#8596 — correct source installation steps and pnpm requirement](https://github.com/ether/etherpad/pull/8596) | Merged · AI-authored, clone command smoke tested; 24 checks passed |
+| Kornia | [#6982 — clarify ONNXSequential setup and chained models](https://github.com/kornia/kornia/pull/6982) | Merged · AI-authored, maintainer feedback addressed and approved |
 | Open-source AI contribution policies | [#96 — add five policies and refresh Kornia](https://github.com/melissawm/open-source-ai-contribution-policies/pull/96) | Submitted · AI-authored, sources verified; awaiting review |
 | OpenHands docs | [#1211 — align contributor Node requirement with Agent Canvas](https://github.com/OpenHands/docs/pull/1211) | Submitted · AI-authored, source checked; awaiting review |
 | Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
-| GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Draft submitted · AI-authored, source checked; awaiting review |
+| GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Merged · AI-authored, source checked; 14 checks passed |
 | GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Merged · AI-authored, source checked; no runtime tests |
 | Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI examples tested; review feedback addressed |
 | Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
