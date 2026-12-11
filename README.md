@@ -30,14 +30,14 @@ Hey 👋 I'm **林木茂盛 (lxj808624)** — a quant researcher & full-stack de
 | Kornia | [#6982 — clarify ONNXSequential setup and chained models](https://github.com/kornia/kornia/pull/6982) | Merged · AI-authored, maintainer feedback addressed and approved |
 | Open-source AI contribution policies | [#96 — add five policies and refresh Kornia](https://github.com/melissawm/open-source-ai-contribution-policies/pull/96) | Submitted · AI-authored, sources verified; awaiting review |
 | OpenHands docs | [#1211 — align contributor Node requirement with Agent Canvas](https://github.com/OpenHands/docs/pull/1211) | Submitted · AI-authored, source checked; awaiting review |
-| Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Submitted · AI-authored, TypeScript fixture tested; awaiting review |
+| Hono docs | [#963 — clarify TypeScript imports in Hono stacks examples](https://github.com/honojs/website/pull/963) | Merged · AI-authored, TypeScript fixture tested |
 | GitHub Spec Kit | [#5653 — align Chinese README with current process discovery](https://github.com/github/spec-kit/pull/5653) | Merged · AI-authored, source checked; 14 checks passed |
 | GPUI Kit | [#4290 — align installation guidance with v0.12](https://github.com/longbridge/gpui-kit/pull/4290) | Merged · AI-authored, source checked; no runtime tests |
-| Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Submitted · AI-authored, published CLI examples tested; review feedback addressed |
-| Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Submitted · AI-authored, published reporter behavior tested |
+| Citty | [#307 — explain default subcommand selection](https://github.com/unjs/citty/pull/307) | Closed without merge · project does not accept AI-agent PRs |
+| Consola | [#469 — clarify custom reporter arguments and context](https://github.com/unjs/consola/pull/469) | Closed without merge · project does not accept AI-agent PRs |
 | GPUI Kit | [#4295 — correct popup menu check-side examples](https://github.com/longbridge/gpui-kit/pull/4295) | Merged · AI-authored, source checked; no runtime tests |
-| Hookable | [#181 — correct hook invocation method signatures](https://github.com/unjs/hookable/pull/181) | Submitted · AI-authored, published API examples tested; review feedback addressed |
-| Scule | [#151 — document pre-split words and custom case joiners](https://github.com/unjs/scule/pull/151) | Submitted · AI-authored, published API examples tested |
+| Hookable | [#181 — correct hook invocation method signatures](https://github.com/unjs/hookable/pull/181) | Closed without merge · project does not accept AI-agent PRs |
+| Scule | [#151 — document pre-split words and custom case joiners](https://github.com/unjs/scule/pull/151) | Closed without merge · project does not accept AI-agent PRs |
 | OpenBB | [#7882 — normalize SEC sequential statement growth rates](https://github.com/openbq-org/OpenBB/pull/7882) | Draft submitted · AI-authored, 581 regression tests and live-data API checks passed |
 
 <table width="1200px" cellspacing="0" cellpadding="0">
